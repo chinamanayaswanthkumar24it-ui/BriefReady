@@ -1,10 +1,11 @@
+import cors from 'cors'
 import express from 'express'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { analyzeRequest, validateQuotes } from './engine/analyzer.js'
 
 const app = express()
-import cors from 'cors'
+ 
 
 app.use(cors({
   origin: process.env.CLIENT_URL || '*'
